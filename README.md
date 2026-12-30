@@ -2,7 +2,7 @@
 
 How I turn a researched script into a finished, narrated video with AI tools, and how I check the result before it goes out.
 
-I run several narrated video channels on a shared set of tools. The production pipeline is private. This repository describes how it works and includes one small tool, written for this page, that shows the kind of check I rely on. I am happy to walk through the real project on a call.
+I built this pipeline for my own narrated video projects. The production pipeline is private. This repository describes how it works and includes one small tool, written for this page, that shows the kind of check I rely on. I am happy to walk through the real project on a call.
 
 ## The problem
 
@@ -116,7 +116,7 @@ Python, NumPy, FFmpeg and Blender, plus speech-to-text and text-to-speech models
 
 ## My role
 
-I work on this alone. I choose the topics, set the direction, watch every version and decide what is good enough to publish. A finished video takes me at least 30 hours of hands-on work.
+I work on this alone. I choose the topics, set the direction, watch every version and decide what is good enough to publish. A finished video still takes a lot of hands-on work.
 
 Mistakes from earlier videos became the checklists and rules the pipeline follows.
 
